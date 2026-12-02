@@ -1,0 +1,28 @@
+{
+    "prefix": "tdesign",
+    "name": "TDesign Icons",
+    "total": 2358,
+    "author": {
+        "name": "TDesign",
+        "url": "https://github.com/Tencent/tdesign-icons"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT",
+        "url": "https://github.com/Tencent/tdesign-icons/blob/main/LICENSE"
+    },
+    "samples": [
+        "activity",
+        "doge",
+        "dam",
+        "view-list",
+        "rotation",
+        "laptop"
+    ],
+    "height": 24,
+    "category": "UI 24px",
+    "tags": [
+        "Uses Stroke"
+    ],
+    "palette": false
+}
